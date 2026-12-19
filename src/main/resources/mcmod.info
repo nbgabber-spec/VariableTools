@@ -1,0 +1,11 @@
+[
+  {
+    "modid": "variabletools",
+    "name": "Variable Tools",
+    "description": "Hammer, Schaufel, Axt und Sense mit frei einstellbarer Abbaugröße (X, Y, Z von 1 bis 15).",
+    "version": "1.0",
+    "mcversion": "1.7.10",
+    "authorList": ["GRIZZLY"],
+    "useDependencyInformation": false
+  }
+]

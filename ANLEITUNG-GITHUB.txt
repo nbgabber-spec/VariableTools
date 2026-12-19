@@ -1,0 +1,40 @@
+VARIABLE TOOLS - MOD ÜBER GITHUB BAUEN (Minecraft 1.7.10)
+==========================================================
+
+Du brauchst nichts zu installieren. GitHub baut die Mod für dich.
+
+1. Konto anlegen auf github.com (kostenlos) und einloggen.
+
+2. Oben rechts auf "+" > "New repository".
+   Name: VariableTools    Sichtbarkeit: Private oder Public    > "Create repository".
+
+3. Auf der neuen Seite auf den Link "uploading an existing file" klicken.
+
+4. Den KOMPLETTEN INHALT dieses Ordners in das Browserfenster ziehen
+   (nicht den Ordner selbst, sondern alles, was darin liegt:
+   gradle, gtnhShared, src, build.gradle.kts, gradlew, ...).
+   Unten "Commit changes" klicken.
+
+5. WICHTIG - Bau-Datei prüfen: Der versteckte Ordner ".github" wird beim
+   Hochladen manchmal nicht mitgenommen. Prüf im Repository, ob dort ein
+   Ordner ".github" mit "workflows/bauen.yml" zu sehen ist.
+   Wenn nicht:
+     - "Add file" > "Create new file"
+     - Als Dateiname genau eintippen:  .github/workflows/bauen.yml
+       (beim Tippen des "/" entstehen die Ordner automatisch)
+     - Den Inhalt der Datei "WORKFLOW-bauen.yml.txt" hineinkopieren
+     - "Commit changes"
+
+6. Oben auf den Reiter "Actions" klicken. Dort läuft jetzt "Mod bauen"
+   (gelber Punkt = läuft, grüner Haken = fertig, rotes X = Fehler).
+   Das erste Mal dauert es 5 bis 15 Minuten.
+
+7. Wenn der Lauf grün ist: Auf den Lauf klicken und ganz unten bei
+   "Artifacts" auf "VariableTools-Mod" klicken. Es lädt eine ZIP herunter.
+
+8. In der ZIP liegen Jar-Dateien. Nimm die Datei OHNE "-dev" und OHNE
+   "-sources" im Namen (meist "variabletools-1.0.jar" oder ähnlich) und
+   leg sie in den Ordner  %appdata%\.minecraft\mods
+
+Bei einem roten X: Auf den Lauf klicken, dann auf "bauen" und die roten
+Fehlerzeilen kopieren und mir schicken.
